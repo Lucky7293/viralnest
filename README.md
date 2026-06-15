@@ -6,7 +6,7 @@ A professional **Social Media Marketing (SMM) panel** website built with React, 
 
 ## Live Preview
 
-> Deployed on Replit — [View Live Site](https://viralnest.replit.app)
+> Deployed on Replit — [View Live Site](https://web-site-builder--luckysingh24356.replit.app/)
 
 ---
 
